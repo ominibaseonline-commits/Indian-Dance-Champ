@@ -235,6 +235,10 @@ function u(){var d=Math.max(0,t-Date.now()),s=Math.floor(d/1000);
 var v=[[Math.floor(s/86400),'days'],[Math.floor(s%86400/3600),'hours'],[Math.floor(s%3600/60),'mins']];
 el.innerHTML=v.map(function(x){return '<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'}).join('')}
 u();setInterval(u,30000);
+try{history.scrollRestoration='manual'}catch(e){}
+if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+function up(){if(document.activeElement&&document.activeElement.blur)document.activeElement.blur();window.scrollTo({top:0,left:0,behavior:'instant'})}
+up();addEventListener('load',up);addEventListener('pageshow',up);setTimeout(up,300);
 document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
 var f=e.target,b='Name: '+f.n.value+'\nPhone: '+f.p.value+'\nCity: '+f.c.value+'\nCategory: '+f.k.value;
 location.href='mailto:Indiasdancechamp@gmail.com?subject='+encodeURIComponent('India’s Dance Champ registration')+'&body='+encodeURIComponent(b)});
