@@ -309,7 +309,7 @@ bg.addEventListener('click',function(e){e.stopPropagation();mo(!nv.classList.con
 document.addEventListener('click',function(){mo(false)});addEventListener('keydown',function(e){if(e.key==='Escape')mo(false)});
 var ph=document.querySelector('#f [name=p]');ph.addEventListener('input',function(){ph.value=ph.value.replace(/\D/g,'').slice(0,10);ph.setCustomValidity(ph.value.length===10?'':'Please enter a 10-digit phone number')});
 document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
-var f=e.target,b='*India’s Dance Champ*\n\nName: '+f.n.value.trim()+'\nPhone: '+f.p.value+'\nCity: '+f.c.value.trim()+'\nAge Category: '+f.a.value+'\nCategory: '+f.k.value;
+var f=e.target,b='*India’s Dance Champ*\n\nName: '+f.n.value.trim()+'\nPhone: '+f.p.value+'\nCity: '+f.c.value.trim()+'\nAge Category: '+f.a.value+'\nCategory: '+f.k.value+'\n\nThank you for enrolling in India’s Dance Champ. Our team will contact you shortly with the next steps.';
 location.href='https://wa.me/917061630244?text='+encodeURIComponent(b)});
 })();
 </script>
