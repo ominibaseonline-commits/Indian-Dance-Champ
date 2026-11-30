@@ -61,12 +61,12 @@ section{max-width:1080px;margin:0 auto;padding:76px 20px}
 .card p{margin:8px 0 0;color:var(--mute);font-size:15px}
 .num{font:700 clamp(30px,4vw,46px) Syncopate,sans-serif;color:var(--red)}
 .stat{text-align:center}.stat:last-child .num{color:var(--gold)}
-.arches{display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
-.arch{width:210px;height:290px;border-radius:105px 105px 18px 18px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:0 14px 26px;color:#fff;background:linear-gradient(180deg,#2438b8,#121a6e)}
+.arches{display:flex;flex-wrap:nowrap;justify-content:center;gap:clamp(8px,2.5vw,22px)}
+.arch{flex:0 1 190px;min-width:0;aspect-ratio:190/262;border-radius:50% 50% 18px 18px/36% 36% 18px 18px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:0 clamp(6px,1.5vw,14px) clamp(14px,3.5vw,26px);color:#fff;background:linear-gradient(180deg,#2438b8,#121a6e)}
 .arch:nth-child(2){background:linear-gradient(180deg,#2438b8,#121a6e)}
 .arch:nth-child(3){background:linear-gradient(180deg,#f9c923,#e8a400);color:#14112b}
-.arch b{font:700 34px Syncopate,sans-serif;display:block}
-.arch h3{margin-bottom:6px}
+.arch b{font:700 clamp(18px,4.2vw,32px) Syncopate,sans-serif;display:block}.arch p{margin:.5em 0 0;font-size:clamp(10px,2vw,16px);line-height:1.3}.arch .ic{height:clamp(40px,9vw,74px);width:auto;margin:clamp(18px,5vw,40px) 0 auto;flex:none}
+.arch h3{margin-bottom:6px;font-size:clamp(8.5px,1.9vw,13px)}
 .steps{counter-reset:s}
 .steps .card{position:relative}
 .steps .card::before{counter-increment:s;content:"0" counter(s);font:700 34px Syncopate,sans-serif;color:var(--red);display:block;margin-bottom:6px}
@@ -104,8 +104,9 @@ footer img{height:44px;background:#fff;border-radius:10px;padding:4px 10px;margi
 .br.o{background:linear-gradient(90deg,#f58220,#f9a85a);width:62%;left:8%;top:22%}
 .br.g{background:linear-gradient(90deg,#2e8b2e,#5bb85b);width:62%;right:6%;bottom:20%;transform:rotate(-14deg)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media (max-width:900px){nav{flex-wrap:wrap;gap:6px 0;padding-bottom:8px}nav .links{width:100%;justify-content:space-between;gap:0 8px}nav .links>a,nav .dt{font-size:11px;letter-spacing:.01em;white-space:nowrap}nav .dd{position:static}nav .menu{left:12px;right:12px;transform:none;min-width:0;padding-top:4px}nav .menu a{text-align:left}}
-@media (max-width:600px){.hero{height:auto;min-height:0;padding-top:calc(84px + env(safe-area-inset-top,0px))}.hero video{position:relative;inset:auto;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 24%);mask-image:linear-gradient(180deg,transparent 0,#000 24%)}section{padding:56px 16px}nav{flex-wrap:wrap;gap:6px 0;padding-bottom:8px}nav .logo img{height:34px}nav .links{width:100%;justify-content:space-between;gap:0 8px}nav a{font-size:10px;letter-spacing:.01em;white-space:nowrap}nav .dt{font-size:10px;letter-spacing:.01em;white-space:nowrap;gap:4px}nav .dt svg{width:9px;height:9px}nav .dd{position:static}nav .menu{left:12px;right:12px;transform:none;min-width:0;padding-top:4px}nav .menu a{text-align:left}.hero .in{padding:0 12px 10px}.hero h1{font-size:15px}.hero p{margin:4px 0 0;font-size:11px}.hero .btn{padding:7px 18px;font-size:12px;margin-top:8px}}
+@media (max-width:900px){nav .logo img{height:clamp(30px,6vw,40px)}nav .links>a,nav .dt{font-size:clamp(9.5px,1.65vw,11px);letter-spacing:.01em;white-space:nowrap}}
+@media (max-width:600px){.hero{height:auto;min-height:0;padding-top:calc(84px + env(safe-area-inset-top,0px))}.hero video{position:relative;inset:auto;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 24%);mask-image:linear-gradient(180deg,transparent 0,#000 24%)}section{padding:56px 16px}.hero .in{padding:0 12px 10px}.hero h1{font-size:15px}.hero p{margin:4px 0 0;font-size:11px}.hero .btn{padding:7px 18px;font-size:12px;margin-top:8px}}
+@media (max-width:560px){nav{flex-wrap:wrap;gap:6px 0;padding-bottom:8px}nav .logo img{height:34px}nav .links{width:100%;justify-content:space-between;gap:0 8px}nav .links>a,nav .dt{font-size:10px}nav .dt{gap:4px}nav .dt svg{width:9px;height:9px}nav .dd{position:static}nav .menu{left:12px;right:12px;transform:none;min-width:0;padding-top:4px}nav .menu a{text-align:left}}
 </style>
 </head>
 <body>
@@ -182,9 +183,9 @@ footer img{height:44px;background:#fff;border-radius:10px;padding:4px 10px;margi
 <section id="categories">
 <h2>Every format. Every age.</h2>
 <div class="arches">
-<div class="arch"><h3>Sub Junior</h3><b>4–7</b><p>Years</p></div>
-<div class="arch"><h3>Junior</h3><b>8–14</b><p>Years</p></div>
-<div class="arch"><h3>Senior</h3><b>15+</b><p>Years and above</p></div>
+<div class="arch"><svg class="ic" viewBox="0 0 48 64" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(24 62) scale(.6) translate(-24 -62)"><circle cx="24" cy="9" r="6.5" fill="currentColor" stroke="none"/><path d="M24 20v19M24 25 10 13M24 25l14-12M24 39 15 58M24 39l9 19"/></g></svg><h3>Sub Junior</h3><b>4–7</b><p>Years</p></div>
+<div class="arch"><svg class="ic" viewBox="0 0 48 64" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(24 62) scale(.8) translate(-24 -62)"><circle cx="24" cy="9" r="6.5" fill="currentColor" stroke="none"/><path d="M24 20v19M24 25 10 13M24 25l14-12M24 39 15 58M24 39l9 19"/></g></svg><h3>Junior</h3><b>8–14</b><p>Years</p></div>
+<div class="arch"><svg class="ic" viewBox="0 0 48 64" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(24 62) scale(1) translate(-24 -62)"><circle cx="24" cy="9" r="6.5" fill="currentColor" stroke="none"/><path d="M24 20v19M24 25 10 13M24 25l14-12M24 39 15 58M24 39l9 19"/></g></svg><h3>Senior</h3><b>15+</b><p>Years and above</p></div>
 </div>
 <p class="lead" style="margin-top:22px">Age is verified per official registration rules.</p>
 <div class="grid">
