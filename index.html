@@ -118,8 +118,8 @@ footer img{height:44px;background:#fff;border-radius:10px;padding:4px 10px;margi
 
 /* Grand Finale Celebrity Judge */
 #celebrity-judge{padding-bottom:0}
-#celebrity-judge .cj{position:relative;width:min(380px,82vw);margin:0 auto;border-radius:26px;overflow:hidden;line-height:1;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;background:#fff;box-shadow:0 26px 60px #14112b33,0 6px 18px #14112b1f}
-#celebrity-judge .cj .q{font:700 clamp(190px,62vw,300px)/1 Syncopate,Outfit,sans-serif;color:#000;user-select:none}
+#celebrity-judge .cj{position:relative;width:min(380px,82vw);margin:0 auto;border-radius:26px;overflow:hidden;line-height:1;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;background:#12030a;box-shadow:0 26px 60px #14112b66,0 6px 18px #14112b40}
+#celebrity-judge .cj .cj-art{display:block;width:100%;height:100%}
 
 /* Organiser portrait */
 .top .op{flex:none;width:min(230px,62vw);border-radius:22px;overflow:hidden;line-height:0;background:#111;box-shadow:0 18px 44px #14112b55,0 5px 14px #14112b33}
@@ -257,7 +257,69 @@ footer img{height:44px;background:#fff;border-radius:10px;padding:4px 10px;margi
 
 <section id="celebrity-judge">
 <h2>Grand Finale Celebrity Judge</h2>
-<div class="cj" role="img" aria-label="Celebrity judge to be revealed"><span class="q">?</span></div>
+<div class="cj" role="img" aria-label="Celebrity judge to be revealed"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" class="cj-art" aria-hidden="true">
+<defs>
+<radialGradient id="cjs-b" cx="50%" cy="44%" r="75%"><stop offset="0" stop-color="#ff4a22"/><stop offset=".35" stop-color="#d11414"/><stop offset=".7" stop-color="#5a0709"/><stop offset="1" stop-color="#12030a"/></radialGradient>
+<linearGradient id="cjs-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd2b8" stop-opacity=".8"/><stop offset="1" stop-color="#ff5a3a" stop-opacity="0"/></linearGradient>
+<linearGradient id="cjs-beamb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8a8ff" stop-opacity=".8"/><stop offset="1" stop-color="#6a4cff" stop-opacity="0"/></linearGradient>
+<linearGradient id="cjs-rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc58a"/><stop offset="1" stop-color="#ff4a22" stop-opacity=".25"/></linearGradient>
+<linearGradient id="cjs-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a2e"/><stop offset=".07" stop-color="#7a1010"/><stop offset="1" stop-color="#14040a"/></linearGradient>
+<linearGradient id="cjs-q" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfcfdb"/></linearGradient>
+<linearGradient id="cjs-chair" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#241717"/><stop offset=".5" stop-color="#150d0d"/><stop offset="1" stop-color="#241717"/></linearGradient>
+<radialGradient id="cjs-glow"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#ffd9c0" stop-opacity=".55"/><stop offset="1" stop-color="#ff6a3a" stop-opacity="0"/></radialGradient>
+<radialGradient id="cjs-glowb"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#bda8ff" stop-opacity=".55"/><stop offset="1" stop-color="#6a4cff" stop-opacity="0"/></radialGradient>
+<linearGradient id="cjs-suit" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#241719"/><stop offset=".3" stop-color="#120c0d"/><stop offset=".5" stop-color="#0a0607"/><stop offset=".7" stop-color="#120c0d"/><stop offset="1" stop-color="#241719"/></linearGradient>
+<linearGradient id="cjs-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfc7c8"/><stop offset="1" stop-color="#5a4e51"/></linearGradient>
+</defs>
+<rect width="400" height="500" fill="url(#cjs-b)"/>
+<polygon points="26,18 38,18 215,330 40,330" fill="url(#cjs-beam)" opacity=".7"/>
+<polygon points="80,10 92,10 290,330 150,330" fill="url(#cjs-beam)" opacity=".55"/>
+<polygon points="320,10 308,10 110,330 250,330" fill="url(#cjs-beam)" opacity=".55"/>
+<polygon points="374,18 362,18 185,330 360,330" fill="url(#cjs-beam)" opacity=".7"/>
+<polygon points="14,300 24,292 230,420 40,440" fill="url(#cjs-beamb)" opacity=".4"/>
+<polygon points="386,300 376,292 170,420 360,440" fill="url(#cjs-beamb)" opacity=".4"/>
+<circle cx="32" cy="18" r="26" fill="url(#cjs-glow)"/><circle cx="86" cy="10" r="22" fill="url(#cjs-glow)"/><circle cx="314" cy="10" r="22" fill="url(#cjs-glow)"/><circle cx="368" cy="18" r="26" fill="url(#cjs-glow)"/>
+<circle cx="14" cy="296" r="24" fill="url(#cjs-glowb)"/><circle cx="386" cy="296" r="24" fill="url(#cjs-glowb)"/>
+<rect y="436" width="400" height="64" fill="url(#cjs-floor)"/><rect y="434" width="400" height="3" fill="#ffb15a" opacity=".9"/>
+<!-- chair -->
+<path d="M26 440 L26 252 C26 214 52 194 92 194 L308 194 C348 194 374 214 374 252 L374 440 Z" fill="url(#cjs-chair)"/>
+<path d="M44 440 L44 256 C44 228 62 212 94 212 L306 212 C338 212 356 228 356 256 L356 440 Z" fill="#0f0909" opacity=".85"/>
+<path d="M26 252 C26 214 52 194 92 194 L308 194 C348 194 374 214 374 252" fill="none" stroke="url(#cjs-rim)" stroke-width="3" stroke-linecap="round"/>
+<g fill="#2b1c1c" stroke="#ff8a4a" stroke-opacity=".5" stroke-width="1"><circle cx="82" cy="270" r="4"/><circle cx="82" cy="318" r="4"/><circle cx="82" cy="366" r="4"/><circle cx="318" cy="270" r="4"/><circle cx="318" cy="318" r="4"/><circle cx="318" cy="366" r="4"/></g>
+<!-- neck -->
+<path d="M176 220 L176 292 L224 292 L224 220 Z" fill="#050203"/>
+<!-- torso -->
+<path d="M46 440 C48 372 78 322 134 304 C162 294 176 290 178 284 L222 284 C224 290 238 294 266 304 C322 322 352 372 354 440 Z" fill="url(#cjs-suit)"/>
+<path d="M134 304 C162 294 176 290 178 284 M266 304 C238 294 224 290 222 284" stroke="#ff5a2e" stroke-opacity=".55" stroke-width="2" fill="none"/>
+<path d="M46 440 C48 372 78 322 134 304" stroke="url(#cjs-rim)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M354 440 C352 372 322 322 266 304" stroke="url(#cjs-rim)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<!-- shirt, tie, lapels -->
+<path d="M178 284 L222 284 L200 394 Z" fill="url(#cjs-shirt)" opacity=".9"/>
+<path d="M177 282 L199 297 L187 324 L165 298 Z" fill="#e4dcdc" opacity=".9"/>
+<path d="M223 282 L201 297 L213 324 L235 298 Z" fill="#e4dcdc" opacity=".9"/>
+<path d="M191 298 L209 298 L206 316 L194 316 Z" fill="#7a1420"/>
+<path d="M194 316 L206 316 L213 372 L200 390 L187 372 Z" fill="#5c0f1a"/>
+<path d="M200 318 L200 384" stroke="#c0394a" stroke-opacity=".35" stroke-width="1.5"/>
+<polygon points="178,284 152,303 142,330 166,340 197,398 200,392" fill="#191113"/>
+<polygon points="222,284 248,303 258,330 234,340 203,398 200,392" fill="#191113"/>
+<path d="M178 284 L152 303 L142 330 L166 340 L197 398" fill="none" stroke="#ff8a4a" stroke-opacity=".45" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M222 284 L248 303 L258 330 L234 340 L203 398" fill="none" stroke="#ff8a4a" stroke-opacity=".45" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M200 398 L200 440" stroke="#000" stroke-opacity=".5" stroke-width="2"/>
+<!-- head -->
+<path d="M138 160 C138 116 168 94 200 94 C232 94 262 116 262 160 C262 208 240 244 200 248 C160 244 138 208 138 160 Z" fill="#050203"/>
+<ellipse cx="136" cy="182" rx="8" ry="14" fill="#060304"/><ellipse cx="264" cy="182" rx="8" ry="14" fill="#060304"/>
+<!-- hair -->
+<ellipse cx="141" cy="166" rx="7" ry="24" fill="#0b0506"/><ellipse cx="259" cy="166" rx="7" ry="24" fill="#0b0506"/>
+<path d="M134 178 C120 120 146 78 188 66 C208 56 240 60 256 78 C278 98 280 140 266 178 C262 154 254 136 238 126 C218 116 184 118 164 128 C148 138 138 156 134 178 Z" fill="#0b0506"/>
+<path d="M134 178 C120 120 146 78 188 66 C208 56 240 60 256 78 C278 98 280 140 266 178" fill="none" stroke="url(#cjs-rim)" stroke-width="3" stroke-linecap="round"/>
+<path d="M152 96 C164 80 184 70 206 68" stroke="#ffe0bb" stroke-width="1.6" fill="none" opacity=".75" stroke-linecap="round"/>
+<!-- question mark -->
+<g transform="translate(145 112) scale(.78)" style="filter:drop-shadow(0 0 10px rgba(255,255,255,.6))">
+<path d="M25 46 C25 16 48 6 70 6 C96 6 115 22 115 46 C115 68 96 78 84 88 C74 96 71 102 71 116" fill="none" stroke="url(#cjs-q)" stroke-width="27"/>
+<circle cx="71" cy="150" r="15" fill="url(#cjs-q)"/>
+</g>
+</svg>
+</div>
 </section>
 
 <section id="judging">
