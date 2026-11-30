@@ -265,7 +265,7 @@ footer img{height:44px;background:#fff;border-radius:10px;padding:4px 10px;margi
 <form class="form" id="f">
 <h3>Register your interest</h3>
 <label>Full name<input name="n" required autocomplete="name"></label>
-<label>Phone number<input name="p" type="tel" required autocomplete="tel"></label>
+<label>Phone number<input name="p" type="tel" required autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" minlength="10" maxlength="10" title="Enter a 10-digit phone number"></label>
 <label>City<input name="c" required></label>
 <label>Category<select name="k" required>
 <option value="">Choose a category</option>
@@ -299,6 +299,7 @@ function setO(d,o){dds.forEach(function(x){var on=x===d&&o;x.classList.toggle('o
 dds.forEach(function(d){d.firstElementChild.addEventListener('click',function(e){e.stopPropagation();setO(d,hv?true:!d.classList.contains('open'))});
 if(hv){d.addEventListener('mouseenter',function(){setO(d,true)});d.addEventListener('mouseleave',function(){setO(d,false)})}});
 document.addEventListener('click',function(){setO(null,false)});addEventListener('keydown',function(e){if(e.key==='Escape')setO(null,false)});
+var ph=document.querySelector('#f [name=p]');ph.addEventListener('input',function(){ph.value=ph.value.replace(/\D/g,'').slice(0,10);ph.setCustomValidity(ph.value.length===10?'':'Please enter a 10-digit phone number')});
 document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();
 var f=e.target,b='Name: '+f.n.value+'\nPhone: '+f.p.value+'\nCity: '+f.c.value+'\nCategory: '+f.k.value;
 location.href='mailto:Indiasdancechamp@gmail.com?subject='+encodeURIComponent('India’s Dance Champ registration')+'&body='+encodeURIComponent(b)});
